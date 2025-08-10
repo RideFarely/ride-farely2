@@ -142,7 +142,8 @@ export default function WithPhoneMockup() {
               Compare Rides. Save Money. Book Instantly.
             </h1>
             <p className="mt-8 text-lg font-medium text-pretty text-gray-500 sm:text-xl/8">
-              Get real-time fare comparison across Uber, Ola, Rapido and more. No login required. Find the best ride in seconds.
+              Discover the most affordable and reliable ride options in your city. all in one place.
+
             </p>
             <div className="mt-10 flex items-center gap-x-6">
               <a
